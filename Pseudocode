@@ -1,0 +1,24 @@
+Start Program
+    Set count to 0
+    Set total to 0
+    Set max to smallest possible number
+    Set min to largest possible number
+
+    While count is less than 5
+        Ask user to enter a floating-point number
+        Read number
+        Add number to total
+        If number is greater than max, set max to number
+        If number is less than min, set min to number
+        Increase count by 1
+    End While
+
+    calculate average as total ÷ 5
+    calculate interest as total × 0.20
+
+    Print total
+    Print average
+    Print max
+    Print min
+    Print interest
+End Program
